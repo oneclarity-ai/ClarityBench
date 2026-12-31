@@ -1,0 +1,129 @@
+tier,provider,model,context,input_inr_per_1M,cached_input,output,cache_write,inr_per_1M_in_plus_0.5M_out
+Budget,Microsoft MAI,Cyber 2 Flash,,4.76,0.48,23.81,,17
+Budget,Microsoft MAI,MAI Code 2 Flash,,4.76,0.48,23.81,,17
+Budget,OpenAI,gpt-5-nano,,4.76,0.48,38.09,,24
+Budget,OpenAI,gpt-4.1-nano,,9.52,2.38,38.09,,29
+Budget,OpenAI,gpt-6-luna,Short,9.52,0.95,47.61,11.9,33
+Budget,Baseten-hosted,GLM 5.3 Flash,,14.28,2.86,47.61,,38
+Budget,DeepSeek,DeepSeek-V4-Flash,,18.09,2.67,48.57,,42
+Budget,xAI Grok,Grok 4.1,,19.05,,47.61,,43
+Budget,xAI Grok,Grok4 Fast,,19.05,,47.61,,43
+Budget,OpenAI,gpt-4o-mini-0718,,14.28,7.14,57.14,,43
+Budget,OpenAI (open-weight),gpt-oss-120b,,14.28,,57.14,,43
+Budget,Fireworks-hosted,FW GLM 5.3 Flash,,17.9,3.62,59.52,,48
+Budget,OpenAI,gpt-6-luna,Long,19.05,1.9,71.42,23.81,55
+Budget,Meta Llama,Llama 4 Maverick 17B,,23.81,,95.23,,71
+Budget,Mistral,Mistral Codestral,,28.57,,85.71,,71
+Budget,Microsoft MAI,Code 1.1 Flash,,19.05,1.9,114.27,,76
+Budget,OpenAI,gpt-5.6-luna,Short,19.05,1.9,114.27,23.81,76
+Budget,OpenAI,gpt-5.4-nano,,19.05,1.9,119.04,,79
+Budget,xAI Grok,Grok 3 Mini,,23.81,,120.94,,84
+Budget,Baseten-hosted,DS V4.1 Flash,,28.57,0.67,114.27,,86
+Budget,DeepSeek,DeepSeek-V4.1-Flash,,28.57,0.57,114.27,,86
+Budget,DeepSeek,DeepSeek-V4.1-Flash1017,,28.57,0.57,114.27,,86
+Budget,xAI Grok,Code Fast 1,,19.05,,142.84,,90
+Mid,Meta Llama,Llama 3.3 70B,,67.61,,67.61,,101
+Mid,DeepSeek,DeepSeek-V4-Flash-0731,,41.9,1.33,125.7,,105
+Mid,Fireworks-hosted,FW DS V4.1 Flash,,35.71,0.76,142.84,,107
+Mid,OpenAI,gpt-4.1-mini,,38.09,9.52,152.37,,114
+Mid,Mistral,Mistral Large 3,,47.61,,142.84,,119
+Mid,OpenAI,gpt-3.5-turbo16k-0125,,47.61,,142.84,,119
+Mid,OpenAI,gpt-5-mini,,23.81,2.38,190.46,,119
+Mid,OpenAI,gpt-5.1-codex-mini,,23.81,2.38,190.46,,119
+Mid,OpenAI,gpt-5.6-luna,Long,38.09,3.81,171.41,47.61,124
+Mid,DeepSeek,DeepSeek-V3.2,,55.23,,159.98,,135
+Mid,DeepSeek,DeepSeek-V3.2-SP,,55.23,,159.98,,135
+Mid,Mistral,Mistral Large 4,,66.66,6.67,199.98,,167
+Mid,Moonshot Kimi,Kimi K2,,57.14,,238.07,,176
+Mid,OpenAI,gpt-3.5-turbo16k-1106,,95.23,,190.46,,190
+Mid,Moonshot Kimi,Kimi K2.5,,57.14,9.52,285.69,,200
+Mid,Microsoft MAI,Cyber 1.1,,57.14,5.71,333.3,,224
+Mid,Microsoft MAI,MAI Cyber 1 Flash,,57.14,5.71,333.3,,224
+Mid,Cohere,Command A Plus,,76.18,,304.73,,229
+Mid,xAI Grok,Grok 4.2,,119.04,,238.07,,238
+Mid,xAI Grok,Grok 4.3,,119.04,19.05,238.07,,238
+Mid,OpenAI,gpt-3.5-turbo-instruct,,142.84,,190.46,,238
+Mid,OpenAI,gpt-3.5-turbo4k,,142.84,,190.46,,238
+Mid,Moonshot Kimi,Kimi K2.6,,90.47,15.24,380.92,,281
+Mid,Moonshot Kimi,Kimi K2.7 Code,,90.47,18.09,380.92,,281
+Mid,OpenAI,gpt-5.4-mini,,71.42,7.14,428.53,,286
+Mid,OpenAI,o1-mini,,104.75,52.38,419.01,,314
+Mid,OpenAI,o3-mini-0131,,104.75,52.38,419.01,,314
+Mid,OpenAI,o4-mini-0416,,104.75,26.19,419.01,,314
+Mid,DeepSeek,DeepSeek-V3,,108.56,,434.24,,326
+Mid,DeepSeek,DeepSeek-V3-0324,,108.56,,434.24,,326
+Mid,DeepSeek,DeepSeek-V4-Pro,,165.7,13.81,331.4,,331
+Mid,OpenAI,gpt-6.1-terra,Short,95.23,4.76,476.14,119.04,333
+Mid,Baseten-hosted,GLM 5.3,,133.32,13.33,419.01,,343
+Mid,DeepSeek,DeepSeek-V3.1,,117.13,,470.43,,352
+Mid,DeepSeek,DeepSeek-R1,,128.56,,514.24,,386
+Mid,DeepSeek,MAI-DS-R1,,128.56,,514.24,,386
+Mid,OpenAI,codex-mini,,142.84,35.71,571.37,,429
+Mid,xAI Grok,Grok 4.3,Long,238.07,38.09,476.14,,476
+Mid,xAI Grok,Grok 4.6,,190.46,47.61,571.37,,476
+Mid,xAI Grok,Grok 4.7,,190.46,47.61,571.37,,476
+Mid,OpenAI,gpt-3.5-turbo16k,,285.69,,380.92,,476
+High,Mistral,Mistral MM3.5,,142.84,,714.22,,500
+High,OpenAI,gpt-6.1-terra,Long,190.46,9.52,714.22,238.07,548
+High,Microsoft MAI,MAI Thinking 1,,190.46,19.05,761.83,,571
+High,OpenAI,gpt-4.1,,190.46,47.61,761.83,,571
+High,OpenAI,o3-0416,,190.46,47.61,761.83,,571
+High,OpenAI,gpt-5,,119.04,11.9,952.29,,595
+High,OpenAI,gpt-5-chat,,119.04,11.9,952.29,,595
+High,OpenAI,gpt-5-codex,,119.04,11.9,952.29,,595
+High,OpenAI,gpt-5.1,,119.04,11.9,952.29,,595
+High,OpenAI,gpt-5.1-chat,,119.04,11.9,952.29,,595
+High,OpenAI,gpt-5.1-codex,,119.04,11.9,952.29,,595
+High,OpenAI,gpt-5.1-codex-max,,119.04,11.9,952.29,,595
+High,Baseten-hosted,GPT 120B,,190.46,19.05,952.29,,667
+High,OpenAI,gpt-6-sol,Short,190.46,19.05,952.29,238.07,667
+High,OpenAI,gpt-6.1-sol,Short,190.46,9.52,952.29,238.07,667
+High,Cohere,Command A,,238.07,,952.29,,714
+High,OpenAI,gpt-4o-0806,,238.07,119.04,952.29,,714
+High,OpenAI,gpt-4o-1120,,238.07,119.04,952.29,,714
+High,OpenAI,gpt-5.6-terra,Short,190.46,19.05,1142.74,238.07,762
+High,Moonshot Kimi,Kimi 3.1 Pro,,219.03,21.9,1095.13,,767
+High,Fireworks-hosted,Kimi K3.1 Pro,,238.07,23.81,1190.36,,833
+High,OpenAI,gpt-5.2,,166.65,16.66,1333.2,,833
+High,OpenAI,gpt-5.2-chat,,166.65,16.66,1333.2,,833
+High,OpenAI,gpt-5.2-chat-0210,,166.65,16.66,1333.2,,833
+High,OpenAI,gpt-5.2-codex,,166.65,16.66,1333.2,,833
+High,OpenAI,gpt-5.3-chat,,166.65,16.66,1333.2,,833
+High,OpenAI,gpt-5.3-codex,,166.65,16.66,1333.2,,833
+High,xAI Grok,Grok 4.6,Long,380.92,95.23,1142.74,,952
+High,xAI Grok,Grok 4.7,Long,380.92,95.23,1142.74,,952
+High,OpenAI,gpt-5.4,,238.07,23.81,1428.43,,952
+High,Fireworks-hosted,FW Kimi K3,,285.69,28.57,1428.43,,1000
+High,xAI Grok,Grok 3,,285.69,,1428.43,,1000
+High,xAI Grok,Grok 4,,285.69,,1428.43,,1000
+High,Baseten-hosted,Kimi K3,,285.69,28.57,1428.43,,1000
+High,OpenAI,gpt-6-sol,Long,380.92,38.09,1428.43,476.14,1095
+High,OpenAI,gpt-6.1-sol,Long,380.92,19.05,1428.43,476.14,1095
+High,OpenAI,gpt-4o-0513,,476.14,,1428.43,,1190
+High,OpenAI,gpt-5.6-terra,Long,380.92,38.09,1714.12,476.14,1238
+High,OpenAI,gpt-5.6-sol,Short,380.92,38.09,1904.58,476.14,1333
+High,OpenAI,gpt-5.4,Long,476.14,47.61,2142.65,,1547
+High,OpenAI,gpt-5.5,Short,476.14,47.61,2856.86,,1905
+High,OpenAI,gpt-chat-latest (05052026),,476.14,47.61,2856.86,,1905
+High,OpenAI,gpt-chat-latest (05282026),,476.14,47.61,2856.86,,1905
+High,OpenAI,gpt-chat-latest (07012026),,476.14,47.61,2856.86,,1905
+High,OpenAI,gpt-chat-latest (08062026),,476.14,47.61,2856.86,,1905
+High,OpenAI,gpt-chat-latest (10072026),,476.14,47.61,2856.86,,1905
+Premium,OpenAI,gpt-5.6-sol,Long,761.83,76.18,2856.86,952.29,2190
+Premium,OpenAI,gpt-4-turbo-vision-128k,,952.29,,2856.86,,2381
+Premium,OpenAI,gpt-4-turbo128k,,952.29,,2856.86,,2381
+Premium,OpenAI,o3-deep-research-0626,,952.29,238.07,3809.15,,2857
+Premium,OpenAI,gpt-5.5,Long,952.29,95.23,4285.29,,3095
+Premium,OpenAI,gpt-6-astra,Short,952.29,95.23,4761.44,1190.36,3333
+Premium,OpenAI,o1-1217,,1428.43,714.22,5713.73,,4285
+Premium,OpenAI,gpt-6-astra,Long,1904.58,190.46,7142.16,2380.72,5476
+Premium,OpenAI,gpt-4-8k,,2856.86,,5713.73,,5714
+Premium,OpenAI,o3-pro,,1904.58,,7618.3,,5714
+Premium,OpenAI,gpt-5-pro,,1428.43,,11427.45,,7142
+Premium,OpenAI,gpt-5.2-pro,,1999.8,,15998.43,,9999
+Premium,OpenAI,gpt-4-32k,,5713.73,,11427.45,,11427
+Premium,OpenAI,gpt-5.4-pro,,2856.86,,17141.17,,11427
+Premium,OpenAI,gpt-4.5-0227,,7142.16,3571.08,14284.31,,14284
+Premium,OpenAI,gpt-5.4-pro,Long,5713.73,,25711.76,,18570
+Premium,OpenAI,o1-pro,,14284.31,7142.16,57137.25,,42853
+Premium,Anthropic,claude-sonnet-5-5,,186,18.6,930,232.5,1395
